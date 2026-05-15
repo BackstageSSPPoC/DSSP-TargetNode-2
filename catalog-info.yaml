@@ -9,7 +9,7 @@ metadata:
     github.com/project-slug: BackstageSSPPoC/DSSP-TargetNode-2
     backstage.io/techdocs-ref: dir:.
     jenkins.io/job-full-name: Backstage_SSP_PoC/DSSP-TargetNode-2/main
-    argocd/app-name: dssp-targetnode-2-qat
+    argocd/app-name: dssp-targetnode-2-prod
     backstage.io/kubernetes-id: DSSP-TargetNode-2
     sonarqube.org/project-key: dssp-targetnode-2
 
