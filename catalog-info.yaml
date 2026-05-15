@@ -1,0 +1,39 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+
+metadata:
+  name: DSSP-TargetNode-2
+  description: Service DSSP-TargetNode-2
+
+  annotations:
+    github.com/project-slug: BackstageSSPPoC/DSSP-TargetNode-2
+    backstage.io/techdocs-ref: dir:.
+    jenkins.io/job-full-name: Backstage_SSP_PoC/DSSP-TargetNode-2/main
+    argocd/app-name: dssp-targetnode-2-qat
+    backstage.io/kubernetes-id: DSSP-TargetNode-2
+    sonarqube.org/project-key: dssp-targetnode-2
+
+spec:
+  type: service
+  owner: development
+  lifecycle: experimental
+
+# apiVersion: backstage.io/v1alpha1
+# kind: Component
+
+# metadata:
+#   name: DSSP-TargetNode-2
+#   description: Service DSSP-TargetNode-2
+
+#   annotations:
+#     github.com/project-slug: BackstageSSPPoC/DSSP-TargetNode-2
+#     backstage.io/techdocs-ref: dir:.
+#     jenkins.io/job-full-name: Backstage_SSP_PoC/DSSP-TargetNode-2/main
+#     argocd/app-name: dssp-targetnode-2
+#     backstage.io/kubernetes-id: DSSP-TargetNode-2
+#     sonarqube.org/project-key: dssp-targetnode-2
+
+# spec:
+#   type: service
+#   owner: development
+#   lifecycle: experimental
